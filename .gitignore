@@ -1,0 +1,13 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+__pycache__/
+*.pyc
+data/raw/
+data/processed/
+Reports-Daily-Multiple/
+nn_outputs*.zip
+reports/nn/
+.ipynb_checkpoints/
+secrets/
+data/live/
+logs/
+.streamlit/secrets.toml
